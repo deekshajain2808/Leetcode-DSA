@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-22T17:05:12.362Z",
+  "updatedAt": "2026-12-22T17:05:16.584Z",
   "problems": [
     {
       "frontendId": "175",
@@ -43,7 +43,7 @@
           "filename": "0176-second-highest-salary.sql",
           "path": "0176-second-highest-salary/0176-second-highest-salary.sql",
           "sha": "8ab417b1d245279bc535dbbfdccacf23a2880d9c",
-          "lastSyncedAt": "2026-12-22T17:02:40.580Z"
+          "lastSyncedAt": "2026-12-22T17:05:16.584Z"
         }
       ]
     },
