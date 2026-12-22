@@ -5,7 +5,7 @@
     "name": "Manacher",
     "tagId": "80991"
   },
-  "updatedAt": "2026-12-22T17:03:20.993Z",
+  "updatedAt": "2026-12-22T17:06:43.892Z",
   "problems": [
     {
       "frontendId": "5",
@@ -23,7 +23,7 @@
           "filename": "0005-longest-palindromic-substring.cpp",
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp",
           "sha": "1abfcbfe5d8e978cd71015652549bc36d9ca3f57",
-          "lastSyncedAt": "2026-12-22T17:03:20.993Z"
+          "lastSyncedAt": "2026-12-22T17:06:43.892Z"
         }
       ]
     }
