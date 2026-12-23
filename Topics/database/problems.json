@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-23T09:21:41.846Z",
+  "updatedAt": "2026-12-23T09:34:57.024Z",
   "problems": [
     {
       "frontendId": "175",
@@ -123,7 +123,7 @@
           "filename": "0184-department-highest-salary.sql",
           "path": "0184-department-highest-salary/0184-department-highest-salary.sql",
           "sha": "8b007865f84dd2406a518629ba842c18247912bf",
-          "lastSyncedAt": "2026-12-23T09:21:41.846Z"
+          "lastSyncedAt": "2026-12-23T09:34:57.024Z"
         }
       ]
     }
