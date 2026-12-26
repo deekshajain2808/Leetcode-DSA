@@ -5,7 +5,11 @@
     "name": "Database",
     "tagId": "61043"
   },
+<<<<<<< HEAD
   "updatedAt": "2026-12-24T16:47:57.833Z",
+=======
+  "updatedAt": "2026-12-23T09:35:15.496Z",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
   "problems": [
     {
       "frontendId": "175",
@@ -14,16 +18,27 @@
       "problemName": "0175-combine-two-tables",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/combine-two-tables/",
+<<<<<<< HEAD
       "folderPath": "sql leetcode/0175-combine-two-tables/",
       "readmePath": "sql leetcode/0175-combine-two-tables/README.md",
+=======
+      "folderPath": "0175-combine-two-tables/",
+      "readmePath": "0175-combine-two-tables/README.md",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
       "solutions": [
         {
           "language": "MySQL",
           "extension": ".sql",
           "filename": "0175-combine-two-tables.sql",
+<<<<<<< HEAD
           "path": "sql leetcode/0175-combine-two-tables/0175-combine-two-tables.sql",
           "sha": "c99439507db969e9bf36a7d2f5276943beb4d445",
           "lastSyncedAt": "2026-12-23T09:48:55.085Z"
+=======
+          "path": "0175-combine-two-tables/0175-combine-two-tables.sql",
+          "sha": "c99439507db969e9bf36a7d2f5276943beb4d445",
+          "lastSyncedAt": "2026-12-23T09:35:15.496Z"
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
         }
       ]
     },
@@ -34,16 +49,27 @@
       "problemName": "0176-second-highest-salary",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/second-highest-salary/",
+<<<<<<< HEAD
       "folderPath": "sql leetcode/0176-second-highest-salary/",
       "readmePath": "sql leetcode/0176-second-highest-salary/README.md",
+=======
+      "folderPath": "0176-second-highest-salary/",
+      "readmePath": "0176-second-highest-salary/README.md",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
       "solutions": [
         {
           "language": "MySQL",
           "extension": ".sql",
           "filename": "0176-second-highest-salary.sql",
+<<<<<<< HEAD
           "path": "sql leetcode/0176-second-highest-salary/0176-second-highest-salary.sql",
           "sha": "8ab417b1d245279bc535dbbfdccacf23a2880d9c",
           "lastSyncedAt": "2026-12-23T09:48:45.203Z"
+=======
+          "path": "0176-second-highest-salary/0176-second-highest-salary.sql",
+          "sha": "8ab417b1d245279bc535dbbfdccacf23a2880d9c",
+          "lastSyncedAt": "2026-12-23T09:35:10.949Z"
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
         }
       ]
     },
@@ -54,16 +80,27 @@
       "problemName": "0181-employees-earning-more-than-their-managers",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/employees-earning-more-than-their-managers/",
+<<<<<<< HEAD
       "folderPath": "sql leetcode/0181-employees-earning-more-than-their-managers/",
       "readmePath": "sql leetcode/0181-employees-earning-more-than-their-managers/README.md",
+=======
+      "folderPath": "0181-employees-earning-more-than-their-managers/",
+      "readmePath": "0181-employees-earning-more-than-their-managers/README.md",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
       "solutions": [
         {
           "language": "MySQL",
           "extension": ".sql",
           "filename": "0181-employees-earning-more-than-their-managers.sql",
+<<<<<<< HEAD
           "path": "sql leetcode/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
           "sha": "bd2cbf8f2a4aa386a4dce29cd4d6ee2fdcacc9ac",
           "lastSyncedAt": "2026-12-23T09:48:36.252Z"
+=======
+          "path": "0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
+          "sha": "bd2cbf8f2a4aa386a4dce29cd4d6ee2fdcacc9ac",
+          "lastSyncedAt": "2026-12-23T09:35:07.492Z"
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
         }
       ]
     },
@@ -74,16 +111,27 @@
       "problemName": "0182-duplicate-emails",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/duplicate-emails/",
+<<<<<<< HEAD
       "folderPath": "sql leetcode/0182-duplicate-emails/",
       "readmePath": "sql leetcode/0182-duplicate-emails/README.md",
+=======
+      "folderPath": "0182-duplicate-emails/",
+      "readmePath": "0182-duplicate-emails/README.md",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
       "solutions": [
         {
           "language": "MySQL",
           "extension": ".sql",
           "filename": "0182-duplicate-emails.sql",
+<<<<<<< HEAD
           "path": "sql leetcode/0182-duplicate-emails/0182-duplicate-emails.sql",
           "sha": "f3cdd2015db04eb21ee6b888a442b8014ce35f92",
           "lastSyncedAt": "2026-12-23T09:48:28.671Z"
+=======
+          "path": "0182-duplicate-emails/0182-duplicate-emails.sql",
+          "sha": "f3cdd2015db04eb21ee6b888a442b8014ce35f92",
+          "lastSyncedAt": "2026-12-23T09:35:03.823Z"
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
         }
       ]
     },
@@ -94,16 +142,27 @@
       "problemName": "0183-customers-who-never-order",
       "difficulty": "Easy",
       "leetcodeUrl": "https://leetcode.com/problems/customers-who-never-order/",
+<<<<<<< HEAD
       "folderPath": "sql leetcode/0183-customers-who-never-order/",
       "readmePath": "sql leetcode/0183-customers-who-never-order/README.md",
+=======
+      "folderPath": "0183-customers-who-never-order/",
+      "readmePath": "0183-customers-who-never-order/README.md",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
       "solutions": [
         {
           "language": "MySQL",
           "extension": ".sql",
           "filename": "0183-customers-who-never-order.sql",
+<<<<<<< HEAD
           "path": "sql leetcode/0183-customers-who-never-order/0183-customers-who-never-order.sql",
           "sha": "613fbcc43e8779456855c4d8589abdf5992bde5b",
           "lastSyncedAt": "2026-12-23T09:48:19.243Z"
+=======
+          "path": "0183-customers-who-never-order/0183-customers-who-never-order.sql",
+          "sha": "613fbcc43e8779456855c4d8589abdf5992bde5b",
+          "lastSyncedAt": "2026-12-23T09:35:00.750Z"
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
         }
       ]
     },
@@ -114,13 +173,19 @@
       "problemName": "0184-department-highest-salary",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/department-highest-salary/",
+<<<<<<< HEAD
       "folderPath": "sql leetcode/0184-department-highest-salary/",
       "readmePath": "sql leetcode/0184-department-highest-salary/README.md",
+=======
+      "folderPath": "0184-department-highest-salary/",
+      "readmePath": "0184-department-highest-salary/README.md",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
       "solutions": [
         {
           "language": "MySQL",
           "extension": ".sql",
           "filename": "0184-department-highest-salary.sql",
+<<<<<<< HEAD
           "path": "sql leetcode/0184-department-highest-salary/0184-department-highest-salary.sql",
           "sha": "8b007865f84dd2406a518629ba842c18247912bf",
           "lastSyncedAt": "2026-12-23T09:48:00.133Z"
@@ -144,6 +209,11 @@
           "path": "sql leetcode/1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql",
           "sha": "d70086b07e9e3e78a3f8f5618d7df02e25bdcc73",
           "lastSyncedAt": "2026-12-24T16:47:57.833Z"
+=======
+          "path": "0184-department-highest-salary/0184-department-highest-salary.sql",
+          "sha": "8b007865f84dd2406a518629ba842c18247912bf",
+          "lastSyncedAt": "2026-12-23T09:34:57.024Z"
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
         }
       ]
     }

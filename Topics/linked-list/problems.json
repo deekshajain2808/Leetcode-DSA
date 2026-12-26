@@ -5,7 +5,11 @@
     "name": "Linked List",
     "tagId": "7"
   },
+<<<<<<< HEAD
   "updatedAt": "2026-12-23T09:50:44.402Z",
+=======
+  "updatedAt": "2026-12-23T09:36:07.228Z",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
   "problems": [
     {
       "frontendId": "2",
@@ -14,16 +18,27 @@
       "problemName": "0002-add-two-numbers",
       "difficulty": "Medium",
       "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers/",
+<<<<<<< HEAD
       "folderPath": "sql leetcode/0002-add-two-numbers/",
       "readmePath": "sql leetcode/0002-add-two-numbers/README.md",
+=======
+      "folderPath": "0002-add-two-numbers/",
+      "readmePath": "0002-add-two-numbers/README.md",
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
       "solutions": [
         {
           "language": "C++",
           "extension": ".cpp",
           "filename": "0002-add-two-numbers.cpp",
+<<<<<<< HEAD
           "path": "sql leetcode/0002-add-two-numbers/0002-add-two-numbers.cpp",
           "sha": "9052ab617047132e0db4d3c33ab64d9dbd6590ef",
           "lastSyncedAt": "2026-12-23T09:50:44.402Z"
+=======
+          "path": "0002-add-two-numbers/0002-add-two-numbers.cpp",
+          "sha": "9052ab617047132e0db4d3c33ab64d9dbd6590ef",
+          "lastSyncedAt": "2026-12-23T09:36:07.228Z"
+>>>>>>> 4fd2c74cccbc09f71063fa018f4c1226024c225e
         }
       ]
     }
